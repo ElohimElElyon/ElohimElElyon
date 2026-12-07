@@ -17,7 +17,7 @@
 | `[x]` | [**dsh-subfolders**](https://github.com/ElohimElElyon/dsh-subfolders) | Nested workspace folders - real trees, pins, and color tags instead of one flat list |
 | `[x]` | [**dsh-split-screen**](https://github.com/ElohimElElyon/dsh-split-screen) | Side-by-side split view - two live chats with focus routing and scroll swap |
 | `[x]` | [**dsh-tabs**](https://github.com/ElohimElElyon/dsh-tabs) | Browser-style chat tabs - pinned chats, drag reorder, and collapsible color groups |
-| `[ ]` | [**dsh-fonts**](https://github.com/ElohimElElyon/dsh-fonts) | Custom typography layer - custom fonts and readable weights instead of stock defaults |
+| `[x]` | [**dsh-fonts**](https://github.com/ElohimElElyon/dsh-fonts) | Custom typography layer - custom fonts and readable weights instead of stock defaults |
 | `[ ]` | [**dsh-nuclear-fusion**](https://github.com/ElohimElElyon/dsh-nuclear-fusion) | Cloud-local fusion layer - cloud lead drives local workers instead of burning tokens |
 | `[ ]` | [**dsh-dashboard**](https://github.com/ElohimElElyon/dsh-dashboard) | Modular Bento dashboard - extensible widget tiles in one home view |
 | `[ ]` | [**dsh-el-vision**](https://github.com/ElohimElElyon/dsh-el-vision) | Full UI/UX theme overhaul - repaints and reshapes the entire interface |
